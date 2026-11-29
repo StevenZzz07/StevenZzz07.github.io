@@ -1,0 +1,30 @@
+.author__avatar img[src$="profile-rome.jpg"] {
+  width: 100%;
+  max-width: 145px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 53%;
+}
+
+.page__content #experience + ul,
+.page__content #education + ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.page__content #experience + ul > li,
+.page__content #education + ul > li {
+  border-inline-start: 2px solid #d6e1e8;
+  padding-inline-start: 0.85em;
+  margin-bottom: 0.85em;
+}
+
+.page__content #news + ul > li {
+  margin-bottom: 0.55em;
+}
+
+.page__content #news + ul > li > strong {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}

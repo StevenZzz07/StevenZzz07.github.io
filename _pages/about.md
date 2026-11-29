@@ -1,22 +1,40 @@
 ---
 permalink: /
-title: "About me"
+title: "About"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
-Welcome to my site! I am current a third year master student in [NUAA](https://www.nuaa.edu.cn/) (Nanjing University of Aeronautics and Astronautics) advised by [Prof. Cong Peng](http://cae.nuaa.edu.cn/2018/0906/c13664a132202/page.htm) and [Prof. Yangang Wang](https://www.yangangwang.com). My research interests are mainly on 3D Computer Vision, including 3D Reconstruction, Point Cloud Learning, etc. 
 
-In my spare time, I love playing soccer and basketball. I am a devoted supporter of Chelsea club, we are blues! Also I am second Dan in Kendo. 
+I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/). My interests include embodied AI, vision-language-action models, and reinforcement learning. Previously, I worked on embodied AI at [Tars](https://wiyh.tars-ai.com/) and on autonomous driving at [Horizon Robotics](https://www.horizon.auto/).
 
-Education
-======
-* **2019.09-Current:** M.S., NUAA, Nanjing, China.
-* **2015.09-2019.06:** B.E., NUAA, Nanjing, China.
+## News
 
+- **Jul 2026** · I joined [Shanghai AI Lab](https://www.shlab.org.cn/) as an Embodied AI Engineer. Let's build Physical AGI!
+- **May 2026** · I joined [Tars](https://wiyh.tars-ai.com/) as an Embodied AI Engineer.
+- **Apr 2026** · We released [RAD-2](https://hgao-cv.github.io/RAD-2/), a generator–discriminator framework for closed-loop reinforcement learning in autonomous driving.
+- **Mar 2026** · We released [Senna-2](https://hgao-cv.github.io/senna2-project/), which aligns vision-language decisions with end-to-end driving plans.
+- **Jun 2022** · I joined [Horizon Robotics](https://www.horizon.auto/) as a Perception Algorithm Engineer.
+- **Mar 2022** · I successfully defended my master’s thesis, *Low-dimensional Visual Information-driven 3D Reconstruction*.
+- **Sep 2021** · I completed my three-month research internship at Manycore Tech. Thanks to all my collaborators!
 
-Recent News
-======
-* **2021.09:** Finish my three-months internship in [Coohom](https://www.coohom.com/?locale=zh_CN). Thanks to all my collaborators.
-* **2022.03:** Successfully defend my Master's thesis (*Low-dimensional Visual Information-driven 3D Reconstruction*)! Next I will start a new journey as a CV algorithm engineer in [Horizon Robotics](https://www.horizon.ai/).
+## Experience
+
+- **[Shanghai AI Lab](https://www.shlab.org.cn/)**<br>Embodied AI Engineer · Jul 2026–present
+- **[Tars](https://wiyh.tars-ai.com/)**<br>Embodied AI Engineer · May–Jul 2026
+- **[Horizon Robotics](https://www.horizon.auto/)**<br>Perception Algorithm Engineer · Jun 2022–Apr 2026
+- **Manycore Tech**<br>Research Intern · Jun–Oct 2021
+- **Institute of Automation, Chinese Academy of Sciences**<br>Research Intern · Jul–Aug 2018
+
+## Education
+
+- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>M.S. in Navigation, Guidance and Control · Sep 2019–Apr 2022<br>Advised by [Prof. Yangang Wang](https://www.yangangwang.com/) and [Prof. Cong Peng](https://faculty.nuaa.edu.cn/pengcong/zh_CN/index/171351/list/index.htm).
+- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>B.E. in Automation · Sep 2015–Jun 2019
+
+## Awards
+
+- Graduate academic scholarships, NUAA
+- Undergraduate scholarships and student honors, NUAA
+
+Outside work, I enjoy football and basketball, support Chelsea FC, and hold a second dan in kendo.
