@@ -31,7 +31,8 @@
 
 .publication-entry {
   display: grid;
-  gap: 0.85rem;
+  grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+  gap: clamp(0.5rem, 2vw, 0.85rem);
   align-items: start;
   margin: 1.15rem 0 1.45rem;
 }
@@ -39,7 +40,7 @@
 .publication-entry__figure {
   display: grid;
   place-items: center;
-  min-height: 6.5rem;
+  min-height: clamp(3.25rem, 10vw, 6.5rem);
   padding: 0.35rem;
   border: 1px solid #d6e1e8;
   border-radius: 5px;
@@ -63,10 +64,4 @@
 .page__content .publication-entry__links {
   margin: 0.25rem 0;
   font-size: 0.85em;
-}
-
-@media (min-width: 48em) {
-  .publication-entry {
-    grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
-  }
 }

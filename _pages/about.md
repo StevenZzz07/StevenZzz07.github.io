@@ -17,14 +17,14 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
 - **Mar 2026** · We released [Senna-2](https://hgao-cv.github.io/senna2-project/), which aligns vision-language decisions with end-to-end driving plans.
 - **Jun 2022** · I joined [Horizon Robotics](https://www.horizon.auto/) as a Perception Algorithm Engineer.
 - **Mar 2022** · I successfully defended my master’s thesis, *Low-dimensional Visual Information-driven 3D Reconstruction*.
-- **Sep 2021** · I completed my three-month research internship at Manycore Tech. Thanks to all my collaborators!
+- **Sep 2021** · I completed my three-month research internship at [Manycore Tech](https://manycoretech.com/). Thanks to all my collaborators!
 
 ## Experience
 
 - **[Shanghai AI Lab](https://www.shlab.org.cn/)**<br>Embodied AI Engineer · Jul 2026–present
 - **TARS（它石智航）**<br>Embodied AI Engineer · May–Jul 2026
 - **[Horizon Robotics](https://www.horizon.auto/)**<br>Perception Algorithm Engineer · Jun 2022–Apr 2026
-- **Manycore Tech**<br>Research Intern · Jun–Oct 2021
+- **[Manycore Tech](https://manycoretech.com/)**<br>Research Intern · Jun–Oct 2021
 - **Institute of Automation, Chinese Academy of Sciences**<br>Research Intern · Jul–Aug 2018
 
 ## Education
