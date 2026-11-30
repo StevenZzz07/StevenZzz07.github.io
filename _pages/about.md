@@ -7,12 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/). My interests include embodied AI, vision-language-action models, and reinforcement learning. Previously, I worked on embodied AI at [Tars](https://wiyh.tars-ai.com/) and on autonomous driving at [Horizon Robotics](https://www.horizon.auto/).
+I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/). My interests include embodied AI, vision-language-action models, and reinforcement learning. Previously, I worked on embodied AI at [TARS（它石智航）](https://wiyh.tars-ai.com/) and on autonomous driving at [Horizon Robotics](https://www.horizon.auto/).
 
 ## News
 
 - **Jul 2026** · I joined [Shanghai AI Lab](https://www.shlab.org.cn/) as an Embodied AI Engineer. Let's build Physical AGI!
-- **May 2026** · I joined [Tars](https://wiyh.tars-ai.com/) as an Embodied AI Engineer.
+- **May 2026** · I joined [TARS（它石智航）](https://wiyh.tars-ai.com/) as an Embodied AI Engineer.
 - **Apr 2026** · We released [RAD-2](https://hgao-cv.github.io/RAD-2/), a generator–discriminator framework for closed-loop reinforcement learning in autonomous driving.
 - **Mar 2026** · We released [Senna-2](https://hgao-cv.github.io/senna2-project/), which aligns vision-language decisions with end-to-end driving plans.
 - **Jun 2022** · I joined [Horizon Robotics](https://www.horizon.auto/) as a Perception Algorithm Engineer.
@@ -22,7 +22,7 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
 ## Experience
 
 - **[Shanghai AI Lab](https://www.shlab.org.cn/)**<br>Embodied AI Engineer · Jul 2026–present
-- **[Tars](https://wiyh.tars-ai.com/)**<br>Embodied AI Engineer · May–Jul 2026
+- **[TARS（它石智航）](https://wiyh.tars-ai.com/)**<br>Embodied AI Engineer · May–Jul 2026
 - **[Horizon Robotics](https://www.horizon.auto/)**<br>Perception Algorithm Engineer · Jun 2022–Apr 2026
 - **Manycore Tech**<br>Research Intern · Jun–Oct 2021
 - **Institute of Automation, Chinese Academy of Sciences**<br>Research Intern · Jul–Aug 2018
