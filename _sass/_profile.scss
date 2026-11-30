@@ -50,6 +50,7 @@
 .publication-entry__figure img {
   display: block;
   width: 100%;
+  height: auto;
   max-height: 11rem;
   object-fit: contain;
 }
@@ -64,4 +65,34 @@
 .page__content .publication-entry__links {
   margin: 0.25rem 0;
   font-size: 0.85em;
+}
+
+.page__content .publication-entry__authors {
+  margin: 0.25rem 0;
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+.publication-entry__author-list summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.publication-entry__author-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.publication-entry__author-toggle {
+  color: #26728a;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.publication-entry__author-list:not([open]) .author-toggle-fewer,
+.publication-entry__author-list[open] .author-toggle-more {
+  display: none;
+}
+
+.page__content .publication-entry__author-list p {
+  margin: 0.15rem 0 0;
 }
