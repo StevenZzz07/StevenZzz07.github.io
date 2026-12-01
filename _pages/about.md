@@ -28,6 +28,11 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
 - **[Manycore Tech](https://manycoretech.com/)**<br>Research Intern · Jun–Oct 2021
 - **Institute of Automation, Chinese Academy of Sciences**<br>Research Intern · Jul–Aug 2018
 
+## Education
+
+- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>M.S. in Navigation, Guidance and Control · Sep 2019–Apr 2022<br>Advised by [Prof. Yangang Wang](https://www.yangangwang.com/) and [Prof. Cong Peng](https://faculty.nuaa.edu.cn/pengcong/zh_CN/index/171351/list/index.htm).
+- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>B.E. in Automation · Sep 2015–Jun 2019
+
 ## Publications
 
 ### 2026
@@ -96,11 +101,6 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
     <p class="publication-entry__venue">M.S. thesis research · NUAA (2021)</p>
   </div>
 </article>
-
-## Education
-
-- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>M.S. in Navigation, Guidance and Control · Sep 2019–Apr 2022<br>Advised by [Prof. Yangang Wang](https://www.yangangwang.com/) and [Prof. Cong Peng](https://faculty.nuaa.edu.cn/pengcong/zh_CN/index/171351/list/index.htm).
-- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>B.E. in Automation · Sep 2015–Jun 2019
 
 ## Awards
 
