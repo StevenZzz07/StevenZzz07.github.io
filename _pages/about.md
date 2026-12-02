@@ -31,7 +31,7 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
 ## Education
 
 - **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>M.S. in Navigation, Guidance and Control · Sep 2019–Apr 2022<br>Advised by [Prof. Yangang Wang](https://www.yangangwang.com/) and [Prof. Cong Peng](https://faculty.nuaa.edu.cn/pengcong/zh_CN/index/171351/list/index.htm).
-- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>B.E. in Automation · Sep 2015–Jun 2019
+- **[Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/)**<br>B.E. in Automation · Sep 2015–Jun 2019 · Top 5% of cohort
 
 ## Publications
 
