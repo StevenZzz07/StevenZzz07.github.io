@@ -12,6 +12,7 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
 
 ## News
 
+- **Dec 2026** · We release [SageVLA-D0](https://sage-physicalai.github.io/SageVLA-D0/), a dual-system foundation model for contact-rich dexterous manipulation.
 - **Jul 2026** · I joined [Shanghai AI Lab](https://www.shlab.org.cn/) as an Embodied AI Engineer. Let's build Physical AGI!
 - **May 2026** · I joined TARS（它石智航） as an Embodied AI Engineer.
 - **Apr 2026** · We released [RAD-2](https://hgao-cv.github.io/RAD-2/), a generator–discriminator framework for closed-loop reinforcement learning in autonomous driving.
@@ -36,6 +37,21 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
 ## Publications
 
 ### 2026
+
+<article class="publication-entry">
+  <a class="publication-entry__figure" href="https://sage-physicalai.github.io/SageVLA-D0/images/teaser.png">
+    <img src="https://sage-physicalai.github.io/SageVLA-D0/images/teaser.png" alt="SageVLA-D0 overview showing training data, the dual-system policy, and dexterous manipulation evaluations" width="2300" height="1295" loading="lazy" decoding="async">
+  </a>
+  <div>
+    <h4 class="publication-entry__title">SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation</h4>
+    <details class="publication-entry__authors publication-entry__author-list">
+      <summary>Yangkun Zhu, <strong>Yifan Zhu</strong>, Chengyu Lin, Jiaqi Quan <span class="publication-entry__author-toggle author-toggle-more">· 24 more authors</span><span class="publication-entry__author-toggle author-toggle-fewer"> · Show fewer</span></summary>
+      <p>Zilong Xie, Wensi Huang, Yang Li, Minghao Liu, Jinda Du, Xingyu Ji, Yao Mu, Tutian Tang, Haoxiang Ma, Junhao Cai, Dong Wei, Guixing Chen, Xiaoxu Xu, Yuan Xie, Fengming Shi, Wenqiang Xu, Xueyue Zhu, Yifu Yuan, Ce Hao, Jinhui Ye, Shiquan Wang, Cewu Lu, Qiaojun Yu, Weinan Zhang</p>
+    </details>
+    <p class="publication-entry__venue">arXiv preprint, 2026</p>
+    <p class="publication-entry__links"><a href="https://arxiv.org/abs/2612.02556">Paper</a> · <a href="https://sage-physicalai.github.io/SageVLA-D0/">Project page</a></p>
+  </div>
+</article>
 
 <article class="publication-entry">
   <a class="publication-entry__figure" href="https://sage-physicalai.github.io/internw0/images/report/overview.png">
