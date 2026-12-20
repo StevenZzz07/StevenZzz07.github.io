@@ -72,8 +72,9 @@ I’m an **Embodied AI Engineer** at [Shanghai AI Lab](https://www.shlab.org.cn/
   <div>
     <h4 class="publication-entry__title">RAD-2: Scaling Reinforcement Learning in a Generator-Discriminator Framework</h4>
     <p class="publication-entry__authors">Hao Gao, Shaoyu Chen, <strong>Yifan Zhu</strong>, Yuehao Song, Wenyu Liu, Qian Zhang, Xinggang Wang</p>
-    <p class="publication-entry__venue">IEEE TPAMI, 2026 · Early Access</p>
-    <p class="publication-entry__links"><a href="https://arxiv.org/abs/2604.15308">Paper</a> · <a href="https://hgao-cv.github.io/RAD-2/">Project page</a></p>
+    <p class="publication-entry__venue">IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026 · Early Access</p>
+    <p>RAD-2 combines diffusion-based trajectory generation with a discriminator trained via reinforcement learning to rank candidate trajectories for closed-loop autonomous driving.</p>
+    <p class="publication-entry__links"><a href="https://ieeexplore.ieee.org/document/11773351">Paper</a> · <a href="https://hgao-cv.github.io/RAD-2/">Project page</a></p>
   </div>
 </article>
 
